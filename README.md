@@ -10,11 +10,15 @@ A modern and responsive Music Player Web Application built using HTML, CSS, and 
 🎶 Display song title and artist
 📱 Responsive design for desktop and mobile
 🎧 Dynamic audio loading using JavaScript
+
+
 🛠️ Built With
 HTML5 – Structure
 CSS3 – Styling and layout
 JavaScript (ES6) – Functionality and audio control
 HTML Audio API
+
+
 📂 Project Structure
 music-player/
 │
@@ -26,6 +30,8 @@ music-player/
 │   ├── song2.mp3
 │   └── song3.mp3
 └── images/
+
+
 ⚙️ How It Works
 
 The application uses the HTML5 Audio API to control music playback. JavaScript dynamically updates the UI based on the current song state, progress time, and user interactions.
@@ -35,13 +41,7 @@ Clone the repository:
 git clone https://github.com/your-username/music-player.git
 Open the project folder:
 cd music-player
-Run index.html in your browser.
-🌟 Future Improvements
-Playlist support
-Shuffle & repeat modes
-Dark/Light theme toggle
-Local storage for last played song
-Search functionality
-🤝 Contributing
+Run index.html in your browser.<img width="1916" height="867" alt="Screenshot 2026-03-26 075828" src="https://github.com/user-attachments/assets/82ecc20b-7b19-440a-a80d-90a804eb4bde" />
+<img width="1919" height="867" alt="Screenshot 2026-03-26 075847" src="https://github.com/user-attachments/assets/763b473c-2bc6-4eec-88cb-5b48e04acc0b" />
 
-Contributions, issues, and feature requests are welcome!
+
